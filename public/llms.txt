@@ -1,0 +1,7 @@
+## Pages
+- [Admin Panel - Kerang Kreatif](/adminpanel): Panel admin untuk mengelola produk Kerang Kreatif
+- [Checkout - Kerang Kreatif](/checkout): Selesaikan pembelian Anda di Kerang Kreatif
+- [Kerang Kreatif - Kerajinan Cangkang Kerang Berkualitas](/home): Toko online kerajinan tangan dari cangkang kerang. Berbagai aksesoris dan dekorasi unik dengan tema laut.
+- [Keranjang Belanja - Kerang Kreatif](/cart): Keranjang belanja Anda di Kerang Kreatif
+- [Login Admin - Kerang Kreatif](/login): Halaman login untuk admin Kerang Kreatif
+- [Tentang Kami - Kerang Kreatif](/about): Kerang Kreatif - Toko kerajinan tangan dari cangkang kerang berkualitas di Tangerang
